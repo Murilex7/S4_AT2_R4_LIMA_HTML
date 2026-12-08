@@ -1,0 +1,10 @@
+/* Padronização das imagens dos produtos */
+.produtos img {
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 8px;
+    display: block;
+    margin: 0 auto 12px;
+}
